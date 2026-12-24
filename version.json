@@ -1,0 +1,7 @@
+{
+  "versionName": "1.0.8",
+  "versionCode": 10008,
+  "apkUrl": "https://github.com/panupolge-creator/Speet_for_car/releases/latest/download/Speet_for_car-v1.0.8.apk",
+  "submitWebhookUrl": "https://script.google.com/macros/s/AKfycbx4pL3ntvMeoGAPtdvHo4Dfye3PSE7iYiFNRuVI7BiQxsJbSlryKl7puE8n5AewOmgA/exec",
+  "changelog": "เวอร์ชัน 1.0.8: รองรับระบบแชร์จุดตั้งด่าน/กล้องผ่าน Google Sheet + Apps Script แบบปลอดภัย 100% (เก็บ Token ฝั่ง Google, สวิตช์เปิด-ปิด ON/OFF ได้จาก Google Sheet และรอแอดมินกดอนุมัติก่อนเผยแพร่ขึ้น hazards.json)"
+}
